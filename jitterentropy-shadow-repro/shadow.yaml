@@ -1,9 +1,9 @@
 {
     "experimental": {
         "use_cpu_pinning": false,
-        "use_worker_spinning": false,
+        "use_worker_spinning": false
         # this works around the problem locally, but not in CI
-        "max_unapplied_cpu_latency": "1ns"
+        # "max_unapplied_cpu_latency": "1ns"
     },
     "general": {
         "heartbeat_interval": null,
