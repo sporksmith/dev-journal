@@ -1,0 +1,30 @@
+{
+    "experimental": {
+        "use_cpu_pinning": false,
+        "use_worker_spinning": false,
+        # this works around the problem locally, but not in CI
+        "max_unapplied_cpu_latency": "1ns"
+    },
+    "general": {
+        "heartbeat_interval": null,
+        "log_level": "warning",
+        "progress": false,
+        "stop_time": "100h",
+        "model_unblocked_syscall_latency": true
+    },
+    "hosts": {
+        "host": {
+            "network_node_id": 0,
+            "processes": [
+                {
+                    "path": "target/debug/jitterentropy-shadow-repro"
+                }
+            ]
+        }
+    },
+    "network": {
+        "graph": {
+            "type": "1_gbit_switch"
+        }
+    }
+}
